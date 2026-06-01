@@ -110,7 +110,7 @@ export function MegaContactBand() {
 
           <InfoCard title="Appointments">
             <p className="text-xs leading-relaxed text-muted">
-              Wellness visits and bodywork sessions are scheduled by appointment. Share your goals when you reach out —
+              . visits and bodywork sessions are scheduled by appointment. Share your goals when you reach out —
               we will suggest supportive next steps.
             </p>
             <ul className="mt-4 space-y-2 border-t border-stone-200 pt-4">
@@ -159,7 +159,7 @@ export function MegaContactBand() {
               to="/"
               className="inline-block rounded opacity-95 ring-offset-2 ring-offset-base-950 hover:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-orange"
             >
-              <img src="/logo1.png" alt="GTB Holistic Wellness" className="mx-auto h-8 w-auto sm:h-9" width={100} height={36} />
+              <img src="/logo1.png" alt="GTB Holistic ." className="mx-auto h-8 w-auto sm:h-9" width={100} height={36} />
             </Link>
           </div>
           <p className="text-[10px] font-medium uppercase tracking-[0.16em] text-cream md:text-right">{c.tagline}</p>

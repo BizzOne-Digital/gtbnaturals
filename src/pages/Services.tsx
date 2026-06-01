@@ -31,7 +31,7 @@ export default function Services() {
       <PageHero
         eyebrow="Services"
         title="Modalities that meet you where you are"
-        subtitle="From natural medicine education to therapeutic touch—each service is framed as wellness support with individualized planning."
+        subtitle="From natural medicine education to therapeutic touch—each service is framed as . support with individualized planning."
         breadcrumb={[
           { label: 'Home', to: '/' },
           { label: 'Services' },
@@ -112,7 +112,7 @@ export default function Services() {
                   transition={{ duration: 0.5 }}
                   className="surface-card p-6"
                 >
-                  <h3 className="font-serif text-lg font-semibold text-cream">Wellness scope reminder</h3>
+                  <h3 className="font-serif text-lg font-semibold text-cream">. scope reminder</h3>
                   <p className="mt-3 text-sm leading-relaxed text-muted">
                     Descriptions highlight supportive intentions—not cures or guaranteed timelines. Medical questions,
                     prescriptions, and emergencies belong with your physician or local emergency services.

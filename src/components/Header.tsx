@@ -66,7 +66,7 @@ export function Header() {
           to="/"
           className="flex shrink-0 items-center gap-2 rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
-          <img src="/logo1.png" alt="GTB Holistic Wellness — Home" className="h-10 w-auto sm:h-11" width={120} height={48} />
+          <img src="/logo1.png" alt="GTB Holistic . — Home" className="h-10 w-auto sm:h-11" width={120} height={48} />
         </Link>
 
         <nav className="hidden flex-1 flex-wrap items-center justify-center gap-x-0.5 lg:flex" aria-label="Primary">

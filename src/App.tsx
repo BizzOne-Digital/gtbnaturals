@@ -21,7 +21,7 @@ export default function App() {
           <Route path="/services" element={<Services />} />
           <Route path="/conditions" element={<Conditions />} />
           <Route path="/natural-medicine" element={<ServiceDetailPage />} />
-          <Route path="/herbal-wellness" element={<ServiceDetailPage />} />
+          <Route path="/herbal-." element={<ServiceDetailPage />} />
           <Route path="/manual-osteopathy" element={<ServiceDetailPage />} />
           <Route path="/hypnotherapy" element={<ServiceDetailPage />} />
           <Route path="/massage-therapy" element={<ServiceDetailPage />} />

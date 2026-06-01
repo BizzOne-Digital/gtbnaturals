@@ -40,11 +40,7 @@ export default function Booking() {
         </div>
       </section>
 
-      <section className="border-t border-stone-200 bg-base-900 py-14 sm:py-20">
-        <div className="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
-          <SectionHeading title="Privacy note" subtitle="Appointment inquiries are handled confidentially. See the privacy policy for how information may be stored when you connect a backend." />
-        </div>
-      </section>
+     
 
       <CTASection title="Prefer a phone call?" subtitle="Reach the studio line listed in the footer—voicemail is monitored during business days." />
       </div>
