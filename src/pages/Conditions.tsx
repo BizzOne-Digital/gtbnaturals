@@ -41,8 +41,8 @@ export default function Conditions() {
       <div className="relative z-1">
       <PageHero
         eyebrow="Conditions"
-        title=". themes we may support"
-        subtitle="Browse by category or search keywords. Language reflects holistic support—not claims to diagnose, cure, or replace medical care."
+        title="Conditions We May Support Through Natural Medicine"
+        subtitle=""
         breadcrumb={[
           { label: 'Home', to: '/' },
           { label: 'Conditions' },

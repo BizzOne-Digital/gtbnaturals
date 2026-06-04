@@ -21,7 +21,7 @@ export default function TermsDisclaimer() {
         ]}
       >
         <Button to="/booking" variant="secondary">
-          Contact studio
+          Contact clinic
         </Button>
       </PageHero>
       </div>

@@ -24,9 +24,8 @@ export default function Credentials() {
           { label: 'Home', to: '/' },
           { label: 'Credentials' },
         ]}
-      >
-        <Button to="/booking">Book consultation</Button>
-      </PageHero>
+      />
+
 
       <section className="py-16 sm:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">

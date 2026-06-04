@@ -125,7 +125,7 @@ export function MegaContactBand() {
               to="/booking"
               className="mt-5 inline-flex w-full items-center justify-center rounded-full bg-gradient-to-r from-orange/88 to-orange/68 px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-white shadow-md transition hover:from-orange/95 hover:to-orange/75 hover:shadow-lg hover:shadow-orange/25 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange"
             >
-              Book consultation
+              Contact us
             </Link>
           </InfoCard>
         </div>

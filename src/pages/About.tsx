@@ -18,14 +18,13 @@ export default function About() {
       <PageHero
         eyebrow="About"
         title="Dr. Jagatjit Ahluwalia"
-        subtitle="Holistic practitioner offering natural medicine insight, manual osteopathy, herbal ., hypnotherapy, and massage therapy—with warmth, structure, and respect for your pace."
+        subtitle="At GTB Naturals we Restore Health, Balance, and Vitality where Natural Healing meets Modern Wellness, and it empowers your body to rejuvenate its healing potential so that you can enjoy your life fully."
         breadcrumb={[
           { label: 'Home', to: '/' },
           { label: 'About' },
         ]}
-      >
-        <Button to="/booking">Book consultation</Button>
-      </PageHero>
+      />
+
 
       <section className="py-16 sm:py-24">
         <div className="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-[1fr_1.05fr] lg:gap-16 lg:px-8">
@@ -37,13 +36,12 @@ export default function About() {
             <SectionHeading
               align="left"
               eyebrow="Introduction"
-              title="A whole-person lens, translated into calm, practical care"
-              subtitle="Dr. Jagatjit Ahluwalia offers holistic . support through natural medicine, manual osteopathy, herbal ., hypnotherapy, and therapeutic bodywork. The approach is centered on understanding the whole person — lifestyle, symptoms, stress patterns, physical structure, and . goals — before creating individualized support plans."
+              title="A whole-body approach to health that treats more than symptoms."
+              subtitle="Natural, personalized care for deeper healing and vitality."
             />
             <div className="mt-8 space-y-4 text-base leading-relaxed text-muted">
               <p>
-                Sessions weave evidence-aware natural health education with tactile therapies that soothe the nervous
-                system. You are invited to ask questions, pause when needed, and co-create pacing that fits your life.
+                At GTB Naturals we provide integrative, root-cause-oriented care grounded in natural and manual therapies. Here the clinical approach combines natural medicine, manual osteopathy, herbal therapeutics, hypnotherapy, and body-based treatment modalities to support systemic balance and functional well-being. Each case is approached individually with emphasis on assessment, education, and structured care planning.
               </p>
               <p>
                 This is complementary . care: supportive, transparent, and aligned with professional boundaries.

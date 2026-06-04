@@ -112,7 +112,7 @@ export default function Home() {
               className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-primary sm:text-xs"
             >
               <Leaf className="h-3.5 w-3.5" aria-hidden />
-              Holistic · mental, physical &amp; spiritual wellbeing
+              Healing the Whole Person as a unit — Mentally, Physically and Spiritually with Compassionate care.
             </motion.div>
 
             <motion.h1
@@ -161,7 +161,6 @@ export default function Home() {
               transition={{ duration: 0.5, delay: 0.22 }}
               className="mt-10 flex flex-wrap gap-4"
             >
-              <Button to="/booking">Book Consultation</Button>
               <Button to="/services" variant="secondary">
                 Explore Services
               </Button>

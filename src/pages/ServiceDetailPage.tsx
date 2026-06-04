@@ -41,7 +41,6 @@ export default function ServiceDetailPage() {
         ]}
       >
         <div className="flex flex-wrap gap-4">
-          <Button to="/booking">Book consultation</Button>
           <Button to="/services" variant="secondary">
             All services
           </Button>
