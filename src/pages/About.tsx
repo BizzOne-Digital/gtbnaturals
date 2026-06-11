@@ -18,7 +18,7 @@ export default function About() {
       <PageHero
         eyebrow="About"
         title="Dr. Jagatjit Ahluwalia"
-        subtitle="At GTB Naturals we Restore Health, Balance, and Vitality where Natural Healing meets Modern Wellness, and it empowers your body to rejuvenate its healing potential so that you can enjoy your life fully."
+        subtitle="At GTB Naturals we Restore Health, Balance, and Vitality where Natural Healing meets Modern, and it empowers your body to rejuvenate its healing potential so that you can enjoy your life fully."
         breadcrumb={[
           { label: 'Home', to: '/' },
           { label: 'About' },

@@ -39,8 +39,8 @@ export function MegaContactBand() {
   return (
     <div className="relative">
       <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8 lg:py-10">
-        <div className="grid gap-4 lg:grid-cols-3 lg:gap-5">
-          <InfoCard title="Contact us">
+<div className="grid gap-4 lg:grid-cols-2 lg:gap-5 max-w-5xl mx-auto">
+            <InfoCard title="Contact us">
             <ul className="space-y-3">
               <li className="flex gap-3">
                 <IconTile>
@@ -87,26 +87,7 @@ export function MegaContactBand() {
             </ul>
           </InfoCard>
 
-          <InfoCard title="Clinic & hours">
-            <div className="flex gap-3">
-              <IconTile>
-                <MapPin className="h-4 w-4" aria-hidden />
-              </IconTile>
-              <p className="text-cream/95">{c.address}</p>
-            </div>
-            <div className="mt-5 flex items-center gap-2 border-t border-stone-200 pt-4">
-              <Clock className="h-4 w-4 text-orange" aria-hidden />
-              <p className="text-[10px] font-bold uppercase tracking-wider text-muted">Hours</p>
-            </div>
-            <ul className="mt-3 space-y-2">
-              {c.hours.map((row) => (
-                <li key={row.label} className="flex items-center justify-between gap-3 text-xs sm:text-sm">
-                  <span className="text-muted">{row.label}</span>
-                  <span className="text-right font-medium text-cream">{row.value}</span>
-                </li>
-              ))}
-            </ul>
-          </InfoCard>
+        
 
           <InfoCard title="Appointments">
             <p className="text-xs leading-relaxed text-muted">
