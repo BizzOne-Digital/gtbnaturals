@@ -1,4 +1,4 @@
-import { Clock, Facebook, Mail, MapPin, Phone } from 'lucide-react'
+import { Facebook, Mail, Phone } from 'lucide-react'
 import { type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { siteContact } from '../data/siteContact'
